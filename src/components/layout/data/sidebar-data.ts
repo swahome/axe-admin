@@ -33,17 +33,17 @@ export const sidebarData: SidebarData = {
   },
   teams: [
     {
-      name: 'Shadcn Admin',
+      name: 'Axe Admin',
       logo: Command,
       plan: 'Vite + ShadcnUI',
     },
     {
-      name: 'Acme Inc',
+      name: 'Axe Inc',
       logo: GalleryVerticalEnd,
       plan: 'Enterprise',
     },
     {
-      name: 'Acme Corp.',
+      name: 'Axe Corp.',
       logo: AudioWaveform,
       plan: 'Startup',
     },
@@ -133,27 +133,27 @@ export const sidebarData: SidebarData = {
           items: [
             {
               title: 'Unauthorized',
-              url: '/errors/unauthorized',
+              url: '/401',
               icon: Lock,
             },
             {
               title: 'Forbidden',
-              url: '/errors/forbidden',
+              url: '/403',
               icon: UserX,
             },
             {
               title: 'Not Found',
-              url: '/errors/not-found',
+              url: '/404',
               icon: FileX,
             },
             {
               title: 'Internal Server Error',
-              url: '/errors/internal-server-error',
+              url: '/500',
               icon: ServerOff,
             },
             {
               title: 'Maintenance Error',
-              url: '/errors/maintenance-error',
+              url: '/503',
               icon: Construction,
             },
           ],

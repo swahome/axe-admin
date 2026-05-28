@@ -15,6 +15,10 @@ import {
   SidebarMenuItem,
   useSidebar,
 } from '@/components/ui/sidebar'
+import {
+  type DashboardTeamName,
+  useDashboardStore,
+} from '@/stores/dashboard-store'
 
 type TeamSwitcherProps = {
   teams: {
@@ -26,7 +30,12 @@ type TeamSwitcherProps = {
 
 export function TeamSwitcher({ teams }: TeamSwitcherProps) {
   const { isMobile } = useSidebar()
-  const [activeTeam, setActiveTeam] = React.useState(teams[0])
+  const activeTeamName = useDashboardStore((state) => state.activeTeam)
+  const setActiveTeam = useDashboardStore((state) => state.setActiveTeam)
+  const activeTeam = React.useMemo(
+    () => teams.find((team) => team.name === activeTeamName) ?? teams[0],
+    [activeTeamName, teams]
+  )
 
   return (
     <SidebarMenu>
@@ -61,7 +70,7 @@ export function TeamSwitcher({ teams }: TeamSwitcherProps) {
             {teams.map((team, index) => (
               <DropdownMenuItem
                 key={team.name}
-                onClick={() => setActiveTeam(team)}
+                onClick={() => setActiveTeam(team.name as DashboardTeamName)}
                 className='gap-2 p-2'
               >
                 <div className='flex size-6 items-center justify-center rounded-sm border'>

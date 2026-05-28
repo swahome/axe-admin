@@ -1,14 +1,11 @@
-# Shadcn Admin Dashboard
+# Axe Admin Dashboard
 
-Admin Dashboard UI crafted with Shadcn and Vite. Built with responsiveness and accessibility in mind.
+Axe Admin is a repackaged dashboard UI built for custom internal and public use on top of the original Shadcn Admin project. It keeps the original component approach and extends it with Axe-specific demo workspaces and content.
 
-![alt text](public/images/shadcn-admin.png)
+![alt text](public/images/axe-admin.png)
 
-[![Sponsored by Clerk](https://img.shields.io/badge/Sponsored%20by-Clerk-5b6ee1?logo=clerk)](https://go.clerk.com/GttUAaK)
 
-I've been creating dashboard UIs at work and for my personal projects. I always wanted to make a reusable collection of dashboard UI for future projects; and here it is now. While I've created a few custom components, some of the code is directly adapted from ShadcnUI examples.
-
-> This is not a starter project (template) though. I'll probably make one in the future.
+This repository adapts the upstream work by [@satnaing](https://github.com/satnaing) and is published with explicit credit to the original author. The UI foundation, layout system, and many component patterns come from [satnaing/shadcn-admin](https://github.com/satnaing/shadcn-admin), with local branding, dashboard variants, and content changes layered on top.
 
 ## Features
 
@@ -20,6 +17,8 @@ I've been creating dashboard UIs at work and for my personal projects. I always 
 - 10+ pages
 - Extra custom components
 - RTL support
+- Switchable Axe Admin, Axe Inc, and Axe Corp. dashboard presets
+- Standalone public error pages for 401, 403, 404, 500, and 503 routes
 
 <details>
 <summary>Customized Components (click to expand)</summary>
@@ -74,18 +73,24 @@ If you want to update components using the Shadcn CLI (e.g., `npx shadcn@latest 
 
 **Auth (partial):** [Clerk](https://go.clerk.com/GttUAaK)
 
+## Credits
+
+- Original project and design foundation: [satnaing/shadcn-admin](https://github.com/satnaing/shadcn-admin)
+- Original author: [@satnaing](https://github.com/satnaing)
+- This repo: Axe-specific repackaging and demo data adjustments on top of the upstream UI
+
 ## Run Locally
 
 Clone the project
 
 ```bash
-  git clone https://github.com/satnaing/shadcn-admin.git
+  git clone https://github.com/swahome/axe-admin.git
 ```
 
 Go to the project directory
 
 ```bash
-  cd shadcn-admin
+  cd axe-admin
 ```
 
 Install dependencies
@@ -100,19 +105,9 @@ Start the server
   pnpm run dev
 ```
 
-## Sponsoring this project ❤️
-
-If you find this project helpful or use this in your own work, consider [sponsoring me](https://github.com/sponsors/satnaing) to support development and maintenance. You can [buy me a coffee](https://buymeacoffee.com/satnaing) as well. Don’t worry, every penny helps. Thank you! 🙏
-
-For questions or sponsorship inquiries, feel free to reach out at [satnaingdev@gmail.com](mailto:satnaingdev@gmail.com).
-
-### Current Sponsor
-
-- [Clerk](https://go.clerk.com/GttUAaK) - authentication and user management for the modern web
-
 ## Author
 
-Crafted with 🤍 by [@satnaing](https://github.com/satnaing)
+Original UI foundation by [@satnaing](https://github.com/satnaing). Axe Admin repackaging and downstream changes maintained in this repository.
 
 ## License
 
